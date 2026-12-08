@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 180">
+
+<defs>
+  <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset=".28" stop-color="#DDE1E5"/>
+    <stop offset=".58" stop-color="#8F969E"/>
+    <stop offset=".78" stop-color="#F1F3F5"/>
+    <stop offset="1" stop-color="#AEB5BD"/>
+  </linearGradient>
+</defs>
+
+<g transform="translate(28 34) scale(1.05)" fill="url(#silver)" stroke="#C7CCD2" stroke-width=".35" stroke-linejoin="miter">
+<path d="M73 11 L11 10 L24 24 L67 24 L73 30 L11 91 L29 91 L87 37 L87 25 Z"/><path d="M97 68 L79 50 L70 58 L79 68 L68 78 L54 77 L40 91 L75 90 Z"/><path d="M17 71 L29 60 L30 50 L41 50 L54 38 L17 38 Z"/>
+</g>
+<g fill="#F5F5F5" font-family="Montserrat, Arial, sans-serif">
+  <text x="164" y="91" font-size="61" font-weight="600" letter-spacing="1.4">BEKOBEK</text>
+  <text x="167" y="132" font-size="19" font-weight="500" letter-spacing="10.2">DIGITAL STUDIO</text>
+</g>
+</svg>

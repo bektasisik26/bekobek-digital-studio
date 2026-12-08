@@ -12,6 +12,9 @@ export const metadata: Metadata = {
   title: "BEKOBEK Digital Studio",
   description:
     "Markanızı geleceğe taşıyan yaratıcı çözümler, özgün dijital deneyimler ve akıllı teknolojiler.",
+  icons: {
+    icon: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/brand/bekobek-mark.svg`,
+  },
 };
 
 export default function RootLayout({
